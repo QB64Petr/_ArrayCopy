@@ -1,0 +1,4 @@
+
+_ArrayCopy destination start coordinate count must match destination dimensions
+Caused by (or after):_ARRAYCOPY SOURCEVALUES& ( ) TO TARGETVALUES& ( 1 )
+LINE 5:_ArrayCopy sourceValues&() To targetValues&(1)

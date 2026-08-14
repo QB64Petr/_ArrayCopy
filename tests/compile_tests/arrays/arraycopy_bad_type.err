@@ -1,0 +1,4 @@
+
+_ArrayCopy requires arrays with the same element type
+Caused by (or after):_ARRAYCOPY SOURCEVALUES& ( ) TO TARGETVALUES% ( )
+LINE 5:_ArrayCopy sourceValues&() To targetValues%()

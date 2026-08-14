@@ -1,0 +1,4 @@
+
+_ArrayCopy does not support arrays of UDT elements
+Caused by (or after):_ARRAYCOPY SOURCEVALUES ( ) TO TARGETVALUES ( )
+LINE 8:_ArrayCopy sourceValues() To targetValues()

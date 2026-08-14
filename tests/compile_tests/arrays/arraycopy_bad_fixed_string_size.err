@@ -1,0 +1,4 @@
+
+_ArrayCopy requires fixed-length STRING arrays with the same element size
+Caused by (or after):_ARRAYCOPY SOURCETEXT ( ) TO TARGETTEXT ( )
+LINE 5:_ArrayCopy sourceText() To targetText()
